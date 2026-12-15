@@ -1,0 +1,1 @@
+print("This is Mamma Mia's Group Python Project")
