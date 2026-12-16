@@ -32,28 +32,28 @@ def main():
         choice = main_menu()
 
         if choice == "1":
-           display_pizza() # Print statements will be replaced with functions
+           display_pizza()
 
         elif choice == "2":
-            print("Displaying pizza details...")
+            print("Displaying pizza details...") # will be replaced with functions
 
         elif choice == "3":
-            print("Creating customer order...")
+            print("Creating customer order...") # will be replaced with functions
 
         elif choice == "4":
-            print("Reviewing current order...")
+            print("Reviewing current order...") # will be replaced with functions
 
         elif choice == "5":
-            print("Updating order quantity...")
+            print("Updating order quantity...") # will be replaced with functions
 
         elif choice == "6":
-            print("Removing item from order...")
+            print("Removing item from order...") # will be replaced with functions
 
         elif choice == "7":
-            print("Applying Seasonal discount...")
+            print("Applying Seasonal discount...") # will be replaced with functions
 
         elif choice == "8":
-            print("Calculating final bill...")
+            print("Calculating final bill...") # will be replaced with functions
 
         elif choice == "9":
             print("\nThank you for visiting Mamma Mia's Pizzeria!")
