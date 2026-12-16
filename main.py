@@ -1,8 +1,11 @@
 # Mamma Mia's Pizzeria
 # Main Application
 
-# Display the main menu
 from Menu import*
+from ordering import*
+from employee import*
+
+# Display the main menu
 def main_menu():
 
     print("\n===================================")
@@ -34,7 +37,7 @@ def main():
            display_pizza()
 
         elif choice == "2":
-            print("Creating customer order...") # will be replaced with functions
+            create_order()
 
         elif choice == "3":
             print("Reviewing current order...") # will be replaced with functions
@@ -46,10 +49,10 @@ def main():
             print("Removing item from order...") # will be replaced with functions
 
         elif choice == "6":
-            print("Applying Seasonal discount...") # will be replaced with functions
+            seasonal_discount()
 
         elif choice == "7":
-            print("Calculating final bill...") # will be replaced with functions
+            calculate_total()
 
         elif choice == "8":
             print("\nThank you for visiting Mamma Mia's Pizzeria!")
@@ -59,7 +62,7 @@ def main():
         else:
             print("Invalid option. Please select a number between 1 and 8.")
         
-        if choice != "9":
+        if choice != "8":
             input("\nPress Enter to return to the main menu...")
 
 # Run application

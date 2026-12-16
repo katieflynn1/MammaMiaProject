@@ -1,4 +1,4 @@
-#mamma Mia Pizzeria App
+# Mamma Mia Pizzeria App
 
 cart = []
 # Discounts and billing 
