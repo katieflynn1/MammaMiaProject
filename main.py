@@ -2,6 +2,7 @@
 # Main Application
 
 # Display the main menu
+from Menu import*
 def main_menu():
 
     print("\n===================================")
@@ -31,7 +32,7 @@ def main():
         choice = main_menu()
 
         if choice == "1":
-            print("Displaying pizza menu...") # Print statements will be replaced with functions
+           display_pizza() # Print statements will be replaced with functions
 
         elif choice == "2":
             print("Displaying pizza details...")
