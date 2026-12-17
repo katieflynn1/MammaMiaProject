@@ -1,5 +1,6 @@
 # Mamma Mia Pizzeria App
-
+from __main__ import cart
+ 
 # Price list
 PIZZA_PRICES = {
    "Margherita": 10.00,
@@ -24,7 +25,6 @@ def apply_discount(total):
    print(f"Discount applied: - €{discount_amount:.2f}")
    return final_price
 
-cart=[]
 #15% Seasonal Discount
 def seasonal_discount():
    if not cart:
