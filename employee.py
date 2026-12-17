@@ -8,12 +8,7 @@ PIZZA_PRICES = {
    "Veggie Supreme": 13.00,
    "Hawaiian": 12.50
 }
-#Calculate subtotal from ANY cart format
-def get_subtotal():
-   subtotal = 0
-   for item in cart:
-       subtotal = subtotal + item["price"]
-   return subtotal
+
 # Discounts and billing 
 # Apply custom discount percentage
 def apply_discount(total):
