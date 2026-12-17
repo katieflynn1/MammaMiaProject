@@ -4,6 +4,7 @@
 # Display the main menu
 from Menu import*
 from order_management import*
+from employee import*
 from ordering import*
 def main_menu():
  
@@ -48,7 +49,8 @@ def main():
             remove_item(current_order)
  
         elif choice == "6":
-            print("Applying Seasonal discount...") # will be replaced with functions
+           total = review_order(current_order)
+           discounted_total = apply_discount(total)# will be replaced with functions
  
         elif choice == "7":
             print("Calculating final bill...") # will be replaced with functions

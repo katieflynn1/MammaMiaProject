@@ -1,25 +1,24 @@
 # Mamma Mia Pizzeria App
-from __main__ import cart
-# Price list
-PIZZA_PRICES = {
-   "Margherita": 10.00,
-   "Pepperoni": 12.00,
-   "BBQ Chicken": 14.00,
-   "Veggie Supreme": 13.00,
-   "Hawaiian": 12.50
-}
-
 # Discounts and billing 
 # Apply custom discount percentage
+from order_management import *
+from Menu import*
+ 
+def get_subtotal(order):
+    subtotal=0
+    for item in order :
+        subtotal =subtotal +item["price"] * item["quantity"]
+        return subtotal
+
 def apply_discount(total):
-   discount_percent = float(input("Enter discount percentage (%): "))
+   discount_percent =int (input("Enter discount percentage (%): "))
    discount_amount = total * (discount_percent /100)
    final_price = total - discount_amount
    print(f"Discount applied: - €{discount_amount:.2f}")
    return final_price
 #15% Seasonal Discount
-def seasonal_discount():
-   if not cart:
+def seasonal_discount(order):
+   if not order:
       print("No items in the cart.")
       return 
    print("\n15% SEASONAL DISCOUNT")
@@ -31,7 +30,7 @@ def seasonal_discount():
    print(f"Final Total:€{final_price:.2f}")
    return final_price
 #total bill calculation
-def calculate_total():
+def calculate_tota(order):
    print("\nFINAL BILL")
    subtotal = get_subtotal()
    print(f"Subtotal:€{subtotal:.2f}")
