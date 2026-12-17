@@ -1,27 +1,25 @@
 # Mamma Mia's Pizzeria
 # Main Application
 
-from Menu import*
-from ordering import*
-from employee import*
-
 # Display the main menu
+from Menu import*
 def main_menu():
 
     print("\n===================================")
     print("       MAMMA MIA'S PIZZERIA")
     print("===================================")
     print("1. Display Pizza Menu")
-    print("2. Create Customer Order")
-    print("3. Review Current Order")
-    print("4. Update Order Quantity")
-    print("5. Remove item from Order")
-    print("6. Apply Seasonal Discount")
-    print("7. Calculate Final Bill")
-    print("8. Exit")
+    print("2. View Pizza Details")
+    print("3. Create Customer Order")
+    print("4. Review Current Order")
+    print("5. Update Order Quantity")
+    print("6. Remove item from Order")
+    print("7. Apply Seasonal Discount")
+    print("8. Calculate Final Bill")
+    print("9. Exit")
     print("===================================")
 
-    choice = input("Please select an option (1-8): ")
+    choice = input("Please select an option (1-9): ")
 
     return choice
 
@@ -37,34 +35,38 @@ def main():
            display_pizza()
 
         elif choice == "2":
-            create_order()
+            print("Displaying pizza details...") # will be replaced with functions
 
         elif choice == "3":
-            print("Reviewing current order...") # will be replaced with functions
+            print("Creating customer order...") # will be replaced with functions
 
         elif choice == "4":
-            print("Updating order quantity...") # will be replaced with functions
+            print("Reviewing current order...") # will be replaced with functions
 
         elif choice == "5":
-            print("Removing item from order...") # will be replaced with functions
+            print("Updating order quantity...") # will be replaced with functions
 
         elif choice == "6":
-            seasonal_discount()
+            print("Removing item from order...") # will be replaced with functions
 
         elif choice == "7":
-            calculate_total()
+            print("Applying Seasonal discount...") # will be replaced with functions
 
         elif choice == "8":
+            print("Calculating final bill...") # will be replaced with functions
+
+        elif choice == "9":
             print("\nThank you for visiting Mamma Mia's Pizzeria!")
             print("Goodbye!")
             break
 
         else:
-            print("Invalid option. Please select a number between 1 and 8.")
+            print("Invalid option. Please select a number between 1 and 9.")
         
-        if choice != "8":
+        if choice != "9":
             input("\nPress Enter to return to the main menu...")
 
 # Run application
-if __name__ == "__main__":
+if __name_
+_ == "__main__":
     main()

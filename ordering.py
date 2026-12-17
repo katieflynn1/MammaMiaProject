@@ -6,6 +6,7 @@ from Menu import *
 
 def create_order():
     order = {}
+    display_pizza()
 
 #start of while loop
     while True:
