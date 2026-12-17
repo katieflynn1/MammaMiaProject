@@ -45,7 +45,7 @@ def main():
             update_quantity(current_order)
  
         elif choice == "5":
-            print("Removing item from order...") # will be replaced with functions
+            remove_item(current_order)
  
         elif choice == "6":
             print("Applying Seasonal discount...") # will be replaced with functions
