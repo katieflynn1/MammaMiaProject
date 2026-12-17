@@ -2,7 +2,7 @@
 # Review orders
 # Update orders
 # Remove orders
- 
+
 from ordering import*
 from Menu import*
 # ordering file returns the dictonary order with values eg: {"Margherita": 2, "Pepperoni": 3} 
@@ -10,20 +10,23 @@ def review_order(order):
     if not order:
         print("No items in the order.")
         return
- 
+
     print("\n----- Current Order -----")
     total = 0
- 
+
     for pizza_name, quantity in order.items():
         for item in pizza.values():
             if item["Name"].strip() == pizza_name.strip():
                 subtotal = item["price"] * quantity
                 total += subtotal
                 print(f"{pizza_name} x {quantity} = €{subtotal:.2f}")
- 
+
+
+
     print(f"\nCurrent Total: €{total:.2f}")
- 
- 
+    return total
+
+
 def update_quantity(order):
     if not order:
         print("No items in the order.")

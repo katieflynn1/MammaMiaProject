@@ -1,5 +1,6 @@
 # Mamma Mia's Pizzeria
 # Main Application
+
 # Display the main menu
 from Menu import*
 from order_management import*
@@ -32,9 +33,9 @@ def main():
     while True:
 
         choice = main_menu()
-        
-        if choice == "1": 
-            display_pizza()
+
+        if choice == "1":
+           display_pizza()
 
         elif choice == "2":
             current_order = create_order()
@@ -53,7 +54,8 @@ def main():
             discounted_total = apply_discount(total)
 
         elif choice == "7":
-              total = calculate_total(current_order)
+
+            total = calculate_total(current_order)
 
         elif choice == "8":
             print("\nThank you for visiting Mamma Mia's Pizzeria!")
@@ -69,3 +71,5 @@ def main():
 # Run application
 if __name__ == "__main__":
     main()
+
+ 
