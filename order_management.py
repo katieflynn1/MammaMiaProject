@@ -52,29 +52,33 @@ def update_quantity(order):
     order[pizza_name] = int(quantity)
     print(pizza_name, "quantity updated to", quantity)
 
-
 def remove_item(order):
+
     if not order:
+
         print("Your order is currently empty.")
+
         return
     print("\n----- Remove Item From Order -----")
-
     for number, item in pizza.items():
+
         if item["Name"] in order:
+
             print(number, "-", item["Name"], "x", order[item["Name"]])
-
     pizza_number = input("Enter pizza number to remove: ")
-
     if not pizza_number.isdigit() or int(pizza_number) not in pizza:
+
         print("Invalid pizza number.")
+
         return
-
     pizza_name = pizza[int(pizza_number)]["Name"]
-
     if pizza_name in order:
+
         del order[pizza_name]
+
         print(pizza_name, "removed from your order.")
+
     else:
+
         print("This pizza is not in your order.")
-
-
+ 
