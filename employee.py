@@ -12,7 +12,7 @@ def apply_discount(total):
 
 #15% Seasonal Discount
 def seasonal_discount():
-   print("\n15% SEASONAL DISCOUNT")
+   print("\n15% SEASONAL DISC\OUNT")
    subtotal = 0
    for item in cart:
       subtotal = subtotal + item["price"]

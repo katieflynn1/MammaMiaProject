@@ -67,6 +67,5 @@ def main():
             input("\nPress Enter to return to the main menu...")
 
 # Run application
-if __name_
-_ == "__main__":
+if __name__ == "__main__":
     main()
