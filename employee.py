@@ -1,6 +1,7 @@
 # Mamma Mia Pizzeria App
 
 cart = []
+
 # Discounts and billing 
 # Apply custom discount percentage
 def apply_discount(total):
@@ -12,7 +13,10 @@ def apply_discount(total):
 
 #15% Seasonal Discount
 def seasonal_discount():
-   print("\n15% SEASONAL DISC\OUNT")
+   if not cart:
+      print("No items in the cart.")
+      return 0
+   print("\n15% SEASONAL DISCOUNT")
    subtotal = 0
    for item in cart:
       subtotal = subtotal + item["price"]
