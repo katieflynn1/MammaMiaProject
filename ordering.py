@@ -1,6 +1,6 @@
 #This file is for ordering pizza
-# a list of available pizza option
-pizzas = ["Margherita", "Pepperoni", "BBQ Chicken", 'Veggie Supreme', "Hawaiian"]
+#importing from the file Menu.py
+from Menu import *
 
 #creating an order. Getting pizza name and quantity as input(via while loop), check for validity against the list: pizzas (via if statement) and the while loop ends when customer enters no
 
@@ -9,18 +9,28 @@ def create_order():
 
 #start of while loop
     while True:
-        pizza = input("Enter pizza name: ").strip().title()
-        if pizza not in pizzas:
-            print("Invalid pizza name. Please enter a pizza from our menu.")
+        pizza_number = input("Enter pizza number (1-5): ")
+        if not pizza_number.isdigit():
+            print("Invalid input. Please enter a number.")
+            continue
+        pizza_number = int(pizza_number)
+        if pizza_number not in pizza:
+            print("Pizza not available. Please choose from the menu.")
             continue
 
-        quantity = int(input("Enter quantity: "))
+        quantity = (input("Enter quantity: "))
+        if not quantity.isdigit() or int(quantity) <= 0:
+            print("Please enter a valid quantity.")
+            continue
 
-        add_to_order(order, pizza, quantity)
+        quantity = int(quantity)
+        pizza_name = pizza[pizza_number]["Name"]
 
-        choice = input("Would you like to order another pizza? (yes/no): ")
+        add_to_order(order, pizza_name, quantity)
 
-        if choice.lower() == "no":
+        choice = input("Would you like to order another pizza? (yes/no): ").strip().lower()
+
+        if choice == "no":
             break
 
     print("Your order has been created successfully!")
